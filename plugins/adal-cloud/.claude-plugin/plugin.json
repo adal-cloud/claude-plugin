@@ -1,12 +1,21 @@
 {
   "name": "adal-cloud",
-  "version": "1.0.0",
-  "description": "Create public HTTPS webhook endpoints and inspect incoming requests with Adal Cloud.",
+  "displayName": "Adal Cloud",
+  "version": "1.2.1",
+  "description": "Create public HTTPS webhook endpoints, inspect incoming requests, send HTTP requests and check their delivery with Adal Cloud.",
   "author": {
     "name": "ADAL CLOUD LLP",
     "email": "hello@adal.cloud"
   },
   "homepage": "https://adal.cloud/en/docs/mcp/quickstart",
   "repository": "https://github.com/adal-cloud/claude-plugin",
-  "keywords": ["webhooks", "http", "mcp"]
+  "license": "MIT",
+  "privacyPolicyUrl": "https://adal.cloud/privacy-policy",
+  "keywords": [
+    "webhooks",
+    "webhook-testing",
+    "http-requests",
+    "http",
+    "mcp"
+  ]
 }

@@ -6,15 +6,14 @@ description: Create a permanent Adal Cloud Inbound webhook URL through the authe
 # Create an Inbound webhook receiver
 
 Use this skill when the user wants a permanent webhook URL in their Adal Cloud account.
-This MCP does not manage temporary Adal Cloud Go sessions, Outbound jobs, Channels,
-Routers, or HTTP Tunnels.
+This skill does not cover sending requests, temporary Adal Cloud Go sessions,
+Channels, Routers or HTTP Tunnels.
 
 ## Prerequisites
 
-Connect a Streamable HTTP MCP client to `https://mcp.adal.cloud/mcp` using
-[OAuth or a dedicated MCP token](https://adal.cloud/auth.md). An API token for
-`api.adal.cloud` is a different credential. Discover current tool input schemas
-through `tools/list`; do not invent settings or use internal service APIs.
+This plugin connects to `https://mcp.adal.cloud/mcp`, and the user signs in to
+Adal Cloud through OAuth. If the tools are unavailable, ask the user to connect
+Adal Cloud first. Use only the settings listed in the tool input schemas.
 
 ## Procedure
 

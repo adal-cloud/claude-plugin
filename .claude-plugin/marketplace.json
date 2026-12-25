@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "adal-cloud",
-      "description": "Create public HTTPS webhook endpoints and inspect incoming requests with Adal Cloud.",
+      "description": "Create public HTTPS webhook endpoints, inspect incoming requests, send HTTP requests and check their delivery with Adal Cloud.",
       "source": "./plugins/adal-cloud"
     }
   ]
